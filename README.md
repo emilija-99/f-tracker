@@ -48,7 +48,7 @@ flutter analyze
 
 ## Support the project
 
-F-Tracker is free. If it helps you, you can support its development on Ko-fi (link coming soon).
+F-Tracker is free. If it helps you, you can support its development on [Ko-fi](https://ko-fi.com/notesfromthetechstack).
 
 ## License
 
