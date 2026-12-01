@@ -9,7 +9,11 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
+      # This repository uses SHA-256 commit ids, and fetching the PR merge
+      # commit by id fails, so check out the branch by name instead.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
